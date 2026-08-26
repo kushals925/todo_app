@@ -78,7 +78,7 @@ The `.env` file contains configuration information and should not be uploaded to
 3. Connect to:
 
 ```text
-mongodb://127.0.0.1:27017
+mongodb://localhost:27017/
 ```
 
 4. The `todo_db` database will be created automatically after the first task is stored.
